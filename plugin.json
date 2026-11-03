@@ -1,0 +1,23 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "oneuptime",
+  "version": "14.0.102",
+  "description": "Work with your OneUptime project from your coding agent: investigate and respond to incidents and alerts, check monitors and status pages, and query logs, metrics and traces.",
+  "author": {
+    "name": "OneUptime",
+    "email": "support@oneuptime.com",
+    "url": "https://oneuptime.com"
+  },
+  "homepage": "https://oneuptime.com/docs/ai/mcp-server",
+  "repository": "https://github.com/OneUptime/oneuptime-agent-plugin",
+  "license": "Apache-2.0",
+  "keywords": [
+    "incident management",
+    "monitoring",
+    "status page",
+    "on-call",
+    "observability",
+    "alerts",
+    "logs"
+  ]
+}
