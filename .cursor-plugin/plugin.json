@@ -1,6 +1,6 @@
 {
   "name": "oneuptime",
-  "version": "14.1.0",
+  "version": "14.2.0",
   "description": "Work with your OneUptime project from your coding agent: investigate and respond to incidents and alerts, check monitors and status pages, and query logs, metrics and traces.",
   "author": {
     "name": "OneUptime",
