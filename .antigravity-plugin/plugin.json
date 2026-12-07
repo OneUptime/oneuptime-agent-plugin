@@ -1,0 +1,29 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "oneuptime",
+  "displayName": "OneUptime",
+  "description": "Work with your OneUptime project: investigate and respond to incidents and alerts, check monitors and status pages, and query logs, metrics and traces.",
+  "version": "18.4.0",
+  "logo": "assets/antigravity-logo.svg",
+  "suggestedPrompts": [
+    "What incidents are open in OneUptime right now?",
+    "Which of my monitors are down or degraded?",
+    "Summarize this week's incidents by severity."
+  ],
+  "author": {
+    "name": "OneUptime",
+    "url": "https://oneuptime.com"
+  },
+  "homepage": "https://oneuptime.com/docs/ai/mcp-server",
+  "repository": "https://github.com/OneUptime/oneuptime-agent-plugin",
+  "license": "Apache-2.0",
+  "keywords": [
+    "incident management",
+    "monitoring",
+    "status page",
+    "on-call",
+    "observability",
+    "alerts",
+    "logs"
+  ]
+}

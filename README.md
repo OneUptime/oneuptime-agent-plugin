@@ -35,11 +35,13 @@ OneUptime is an open-source observability and incident management platform. This
 ## Requirements
 
 - A OneUptime account. On OneUptime Cloud, connecting an MCP client and using API keys need the Growth plan or higher. The public status page tools need no credential.
-- A coding agent that loads plugins and supports sign-in to remote MCP servers, such as Claude Code or Cursor.
+- A coding agent that loads plugins and supports sign-in to remote MCP servers, such as Antigravity, Claude Code or Cursor.
 
 ## Connect
 
 The plugin adds the MCP server at https://oneuptime.com/mcp. There is no key to copy. The first time a tool needs your data, you sign in to OneUptime in your browser, choose the project your agent may work in, and choose read and write or read only. In Claude Code, run `/mcp` and choose **oneuptime** to sign in.
+
+In Antigravity, open **Customizations → Installed**, and under **MCP Servers** choose **Authenticate** next to OneUptime's server.
 
 Your agent can do only what your role in that project allows. You can disconnect it at any time in OneUptime under **Project Settings → AI → MCP Server**.
 
