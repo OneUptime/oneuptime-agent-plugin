@@ -3,7 +3,7 @@
   "name": "oneuptime",
   "displayName": "OneUptime",
   "description": "Work with your OneUptime project: investigate and respond to incidents and alerts, check monitors and status pages, and query logs, metrics and traces.",
-  "version": "18.4.0",
+  "version": "18.5.0",
   "logo": "assets/antigravity-logo.svg",
   "suggestedPrompts": [
     "What incidents are open in OneUptime right now?",
