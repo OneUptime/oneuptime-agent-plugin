@@ -8,8 +8,8 @@ OneUptime is an open-source observability and incident management platform. This
 
 - See open incidents and alerts with their severity, state and timeline, and acknowledge or resolve them.
 - Add internal notes to incidents and alerts, or post a public note to your status page.
-- Find monitors that are down or degraded, and create or change monitors, on-call policies, teams and labels.
-- Manage status pages, announcements and scheduled maintenance.
+- Find monitors that are down or degraded, create monitors, set up who is paged, and invite people to the project.
+- Publish a status page, put monitors on it, and read its announcements and scheduled maintenance.
 - Query logs, metrics, traces, exceptions and other telemetry, read-only.
 - Read public OneUptime status pages.
 
